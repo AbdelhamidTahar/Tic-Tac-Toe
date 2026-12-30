@@ -34,7 +34,6 @@ namespace tic_tac_toe
             public string Symbol { get { return _Symbol; } }
             public Image SymbolImage { get { return _SymbolImage; } }
 
-
             public clsPlayer(string Name, string Synbol, bool IsTurn, Image SymbolImage)
             {
                 _Name = Name;
@@ -42,7 +41,174 @@ namespace tic_tac_toe
                 _IsTurn = IsTurn;
                 _SymbolImage = SymbolImage;
             }
+            private void _UpdateTurnPlayer()
+            {
+                IsTurn = !IsTurn;
+            }
+            static public void _UpdateTurnPlayers(clsPlayer Player1, clsPlayer Player2)
+            {
+                Player1._UpdateTurnPlayer();
+                Player2._UpdateTurnPlayer();
+            }
+            static public clsPlayer _GetPlayerRound(clsPlayer Player1, clsPlayer Player2)
+            {
+                return (Player1.IsTurn == true ? Player1 : Player2);
+            }
+            static public string _GetPlayerRoundName(clsPlayer Player1, clsPlayer Player2)
+            {
+                return _GetPlayerRound(Player1, Player2).Name;
+            }
+            static public void _UpdatePlayerRoundName(clsPlayer Player1, clsPlayer Player2,Label CurrentLabel)
+            {
+                CurrentLabel.Text = _GetPlayerRoundName(Player1, Player2);
+            }
+            private void _RestartPlayer()
+            {
+                IsTurn = false;
+            }
+            static public void _RestartPlayers(clsPlayer Player1, clsPlayer Player2)
+            {
+                Player1._RestartPlayer();
+                Player2._RestartPlayer();
+                Player1.IsTurn = true;
+            }
+            static public void _RestartPlayerRoundName(clsPlayer Player1, clsPlayer Player2, Label CurrentLabel)
+            {
+                _UpdatePlayerRoundName(Player1, Player2, CurrentLabel);
 
+            }
+
+        }
+        
+        class clsCell
+        {
+            static private bool _IsCellAvailable(object sender)
+            {
+                return (((PictureBox)sender).Tag.ToString() == "");
+            }
+
+            static public void _UpdateImageCell(clsPlayer Player1, clsPlayer Player2, object sender)
+            {
+                
+                ((PictureBox)sender).Image = clsPlayer._GetPlayerRound(Player1, Player2).SymbolImage;
+
+            }
+            static public bool _UpdateCell(clsPlayer Player1, clsPlayer Player2, object sender)
+            {
+
+                if (_IsCellAvailable(sender))
+                {
+
+                    ((PictureBox)sender).Tag = clsPlayer._GetPlayerRound(Player1, Player2).Symbol;
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
+
+            }
+
+            static public void _SelecteCellsWin(clsPlayer Player1, clsPlayer Player2, List <PictureBox> Cells)
+            {
+                string SymbolPleyer = clsPlayer._GetPlayerRound(Player1, Player2).Symbol;
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[0], Cells[1], Cells[2]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[0], Cells[1], Cells[2]);
+                    return;
+                }
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[3], Cells[4], Cells[5]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[3], Cells[4], Cells[5]);
+                    return;
+                }
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[6], Cells[7], Cells[8]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[6], Cells[7], Cells[8]);
+                    return;
+                }
+
+
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[0], Cells[3], Cells[6]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[0], Cells[3], Cells[6]);
+                    return;
+                }
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[1], Cells[4], Cells[7]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[1], Cells[4], Cells[7]);
+                    return;
+                }
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[2], Cells[5], Cells[8]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[2], Cells[5], Cells[8]);
+                    return;
+                }
+
+
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[0], Cells[4], Cells[8]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[0], Cells[4], Cells[8]);
+                    return;
+                }
+
+                if (_IsSameImageInPictureBoxes(SymbolPleyer, Cells[2], Cells[4], Cells[6]))
+                {
+                    _SelecteSameImageInPictureBoxes(Cells[2], Cells[4], Cells[6]);
+                    return;
+                }
+            }
+            static public bool _IsCellSelected(PictureBox CurrectPictureBox)
+            {
+                return !(CurrectPictureBox.Tag.ToString() == "");
+            }
+            static public bool _AreAllCellsSelected(List<PictureBox> Cells)
+            {
+                if (!_IsCellSelected(Cells[0]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[1]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[2]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[3]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[4]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[5]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[6]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[7]))
+                    return false;
+
+                if (!_IsCellSelected(Cells[8]))
+                    return false;
+
+                return true;
+            }
+
+        }
+         public void _DisabledAllCells()
+        {
+            _DisabledAllPictureBoxs();
+        }
+         public void _EnabledAllCells()
+        {
+            _EnabledAllPictureBoxs();
         }
 
         clsPlayer Player1 = new clsPlayer("Player1", "X", true, Resources.X);
@@ -77,19 +243,6 @@ namespace tic_tac_toe
 
 
         }
-        private void _UpdateImageCell(object sender)
-        {
-             ((PictureBox)sender).Image = _GetPlayerRound().SymbolImage;
-        }
-        private void _UpdateTurnPlayer(clsPlayer Player)
-        {
-            Player.IsTurn = !Player.IsTurn;
-        }
-        private void _UpdateTurnPlayers(clsPlayer Player1, clsPlayer Player2)
-        {
-            _UpdateTurnPlayer(Player1);
-            _UpdateTurnPlayer(Player2);
-        }
         private void _ShowMessage(string Title, string Message, MessageBoxIcon MessageType)
         {
             switch(MessageType)
@@ -106,42 +259,11 @@ namespace tic_tac_toe
                     }
             }
         }
-        private bool _IsCellAvailable(object sender)
-        {
-            return (((PictureBox)sender).Tag.ToString() == "");
-        }
-        private bool _UpdateCell(clsPlayer Player1, clsPlayer Player2, object sender)
-        {
-
-            if (_IsCellAvailable(sender)) 
-            {
-
-                ((PictureBox)sender).Tag = _GetPlayerRound().Symbol;
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-
-        }
-        private clsPlayer _GetPlayerRound()
-        {
-            return (Player1.IsTurn == true ? Player1 : Player2);
-        }
-        private string _GetPlayerRoundName()
-        {
-            return _GetPlayerRound().Name;
-        }
-        private void _UpdatePlayerRoundName() 
-        {
-            lblPlayerRoundName.Text= _GetPlayerRoundName();
-        }
-        private bool _UpdatelblWinnerName(enGameStatus GameStatus)
+        private bool _UpdatelblWinnerName(enGameStatus GameStatus, clsPlayer Player1, clsPlayer clsPlayer2)
         {
             if (GameStatus == enGameStatus.Win) 
             {
-                lblWinnerName.Text = _GetPlayerRoundName();
+                lblWinnerName.Text = clsPlayer._GetPlayerRoundName(Player1, clsPlayer2);
                 return true;
             }
 
@@ -161,11 +283,11 @@ namespace tic_tac_toe
             return _ChekGameStatus();
 
         }
-        private void _DisabledPictureBox(PictureBox CurrentBox)
+         private void _DisabledPictureBox(PictureBox CurrentBox)
         {
             CurrentBox.Enabled = false;
         }
-        private void _DisabledAllPictureBoxs()
+         private void _DisabledAllPictureBoxs()
         {
             _DisabledPictureBox(pictureBox0);
             _DisabledPictureBox(pictureBox1);
@@ -182,7 +304,7 @@ namespace tic_tac_toe
         {
             CurrentBox.Enabled = true;
         }
-        private void _EnabledAllPictureBoxs()
+         private void _EnabledAllPictureBoxs()
         {
             _EnabledPictureBox(pictureBox0);
             _EnabledPictureBox(pictureBox1);
@@ -202,30 +324,47 @@ namespace tic_tac_toe
         {
             this.Cursor = Cursors.Default;
         }
-        private void _DisabledAllCells()
+
+        private List<PictureBox> _GetPictureBoxes()
         {
-            _DisabledAllPictureBoxs();
+            List<PictureBox> PictureBox= new List<PictureBox>();
+            PictureBox.Add(pictureBox0);
+            PictureBox.Add(pictureBox1);
+            PictureBox.Add(pictureBox2);
+            PictureBox.Add(pictureBox3);
+            PictureBox.Add(pictureBox4);
+            PictureBox.Add(pictureBox5);
+            PictureBox.Add(pictureBox6);
+            PictureBox.Add(pictureBox7);
+            PictureBox.Add(pictureBox8);
+
+            return PictureBox;
+        }
+
+        private List<PictureBox> _GetCells()
+        {
+            return _GetPictureBoxes();
         }
         private void _PlayTurn(object sender)
         {
-            if (_UpdateCell(Player1, Player2, sender))
+            if (clsCell._UpdateCell(Player1, Player2, sender))
             {
-                _UpdateImageCell( sender);
+                clsCell._UpdateImageCell(Player1, Player2, sender);
                 enGameStatus GameStatus = _UpdateGameStatus();
 
                 if (GameStatus == enGameStatus.InProgress) 
                 {
-                    _UpdateTurnPlayers(Player1, Player2);
-                    _UpdatePlayerRoundName();
-                    _UpdatelblWinnerName(GameStatus);
+                   clsPlayer. _UpdateTurnPlayers(Player1, Player2);
+                    clsPlayer._UpdatePlayerRoundName(Player1, Player2,lblPlayerRoundName);
+                    _UpdatelblWinnerName(GameStatus, Player1, Player2);
                     return;
                 }
 
                 if (GameStatus == enGameStatus.Win)
                 {
-                    _UpdatelblWinnerName(GameStatus);
+                    _UpdatelblWinnerName(GameStatus, Player1, Player2);
                     _ChangeCursorToNo();
-                    _SelecteCellsWin();
+                    clsCell._SelecteCellsWin(Player1, Player2, _GetCells());
 
                     _DisabledAllCells();
                     
@@ -236,7 +375,7 @@ namespace tic_tac_toe
 
                 if (GameStatus == enGameStatus.Draw)
                 {
-                    _UpdatelblWinnerName(GameStatus);
+                    _UpdatelblWinnerName(GameStatus, Player1, Player2);
                     _ChangeCursorToNo();
                     _DisabledAllCells();
                     _ShowMessage("Game Over", "Game Over", MessageBoxIcon.Information);
@@ -286,7 +425,7 @@ namespace tic_tac_toe
         private void clsfrmHome_Load(object sender, EventArgs e)
         {
             _RestartPictureBoxesImages();
-            _UpdatePlayerRoundName();
+            clsPlayer._UpdatePlayerRoundName(Player1,Player2,lblPlayerRoundName);
 
         }
         private void _RestartPictureBoxeImage(PictureBox CurrentPicturBox)
@@ -322,33 +461,14 @@ namespace tic_tac_toe
             _RestartPictureBoxeTage(pictureBox7);
             _RestartPictureBoxeTage(pictureBox8);
         }
-        private void _RestartPlayer(clsPlayer CurrentPlayer)
-        {
-            CurrentPlayer.IsTurn = false;
-        }
-        private void _RestartPlayers()
-        {
-            _RestartPlayer(Player1);
-            _RestartPlayer(Player2);
-            Player1.IsTurn = true; 
-        }
-        private void _RestartPlayerRoundName()
-        {
-            _UpdatePlayerRoundName();
-
-        }
-        private void _EnabledAllCells()
-        {
-            _EnabledAllPictureBoxs();
-        }
         private void _RestartGame()
         {
             _ChangePictureBoxsBackColor();
             _RestartPictureBoxesImages();
             _RestartPictureBoxesTags();
 
-            _RestartPlayers();
-            _RestartPlayerRoundName();
+            clsPlayer._RestartPlayers(Player1,Player2);
+            clsPlayer._RestartPlayerRoundName(Player1, Player2,lblPlayerRoundName);
 
             _RestartlblWinnerName();
 
@@ -358,9 +478,8 @@ namespace tic_tac_toe
                 
         }
         enum  enGameStatus { Win = 1, Draw = 2, InProgress = 3};
-        private bool _IsSameImageInPictureBoxes(PictureBox PictureBox1, PictureBox PictureBox2, PictureBox PictureBox3)
+        static private bool _IsSameImageInPictureBoxes(string SymbolPleyer, PictureBox PictureBox1, PictureBox PictureBox2, PictureBox PictureBox3)
         {
-            string SymbolPleyer = _GetPlayerRound().Symbol;
 
             if (
                 (PictureBox1.Tag.ToString() == SymbolPleyer) &&
@@ -371,65 +490,11 @@ namespace tic_tac_toe
 
             return false;
         }
-        private void _SelecteSameImageInPictureBoxes(PictureBox PictureBox1, PictureBox PictureBox2, PictureBox PictureBox3)
+        static private void _SelecteSameImageInPictureBoxes(PictureBox PictureBox1, PictureBox PictureBox2, PictureBox PictureBox3)
         {
             PictureBox1.BackColor = Color.Teal;
             PictureBox2.BackColor = Color.Teal;
             PictureBox3.BackColor = Color.Teal;
-        }
-        private void _SelecteCellsWin()
-        {
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox1, pictureBox2))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox0, pictureBox1, pictureBox2);
-                    return;
-            }
-
-            if (_IsSameImageInPictureBoxes(pictureBox3, pictureBox4, pictureBox5))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox3, pictureBox4, pictureBox5);
-                    return;
-            }
-
-            if (_IsSameImageInPictureBoxes(pictureBox6, pictureBox7, pictureBox8))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox6, pictureBox7, pictureBox8);
-                    return;
-            }
-
-
-
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox3, pictureBox6))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox0, pictureBox3, pictureBox6);
-                    return;
-            }
-
-            if (_IsSameImageInPictureBoxes(pictureBox1, pictureBox4, pictureBox7))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox1, pictureBox4, pictureBox7);
-                    return;
-            }
-
-            if (_IsSameImageInPictureBoxes(pictureBox2, pictureBox5, pictureBox8))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox2, pictureBox5, pictureBox8);
-                    return;
-            }
-
-
-
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox4, pictureBox8))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox0, pictureBox4, pictureBox8);
-                    return;
-            }
-
-            if (_IsSameImageInPictureBoxes(pictureBox2, pictureBox4, pictureBox6))
-            {
-                _SelecteSameImageInPictureBoxes(pictureBox2, pictureBox4, pictureBox6);
-                    return;
-            }
         }
         private void _ChangePictureBoxBackColor(PictureBox CurrentPictureBox,Color BackColor)
         {
@@ -449,75 +514,45 @@ namespace tic_tac_toe
         }
         private bool _IsSameImageInPictureBoxesVertically()
         {
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox1, pictureBox2))
+            string Symbol = clsPlayer._GetPlayerRound(Player1,Player2).Symbol;
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox0, pictureBox1, pictureBox2))
                 return true;
 
-            if (_IsSameImageInPictureBoxes(pictureBox3, pictureBox4, pictureBox5))
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox3, pictureBox4, pictureBox5))
                 return true;
 
-            if (_IsSameImageInPictureBoxes(pictureBox6, pictureBox7, pictureBox8))
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox6, pictureBox7, pictureBox8))
                 return true;
 
             return false;
         }
         private bool _IsSameImageInPictureBoxesHorizontally()
         {
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox3, pictureBox6))
+            string Symbol = clsPlayer._GetPlayerRound(Player1, Player2).Symbol;
+
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox0, pictureBox3, pictureBox6))
                 return true;
 
-            if (_IsSameImageInPictureBoxes(pictureBox1, pictureBox4, pictureBox7))
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox1, pictureBox4, pictureBox7))
                 return true;
 
-            if (_IsSameImageInPictureBoxes(pictureBox2, pictureBox5, pictureBox8))
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox2, pictureBox5, pictureBox8))
                 return true;
 
             return false;
         }
         private bool _IsSameImageInPictureBoxesDiagonally()
         {
-            if (_IsSameImageInPictureBoxes(pictureBox0, pictureBox4, pictureBox8))
+            string Symbol = clsPlayer._GetPlayerRound(Player1, Player2).Symbol;
+
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox0, pictureBox4, pictureBox8))
                 return true;
 
-            if (_IsSameImageInPictureBoxes(pictureBox2, pictureBox4, pictureBox6))
+            if (_IsSameImageInPictureBoxes(Symbol, pictureBox2, pictureBox4, pictureBox6))
                 return true;
 
 
             return false;
-        }
-        private bool _IsCellSelected(PictureBox CurrectPictureBox)
-        {
-            return !(CurrectPictureBox.Tag.ToString() == "");
-        }
-        private bool _AreAllCellsSelected()
-        {
-            if (!_IsCellSelected(pictureBox0))
-                return false;
-
-            if (!_IsCellSelected(pictureBox1))
-                return false;
-
-            if (!_IsCellSelected(pictureBox2))
-                return false;
-
-            if (!_IsCellSelected(pictureBox3))
-                return false;
-
-            if (!_IsCellSelected(pictureBox4))
-                return false;
-
-            if (!_IsCellSelected(pictureBox5))
-                return false;
-
-            if (!_IsCellSelected(pictureBox6))
-                return false;
-
-            if (!_IsCellSelected(pictureBox7))
-                return false;
-
-            if (!_IsCellSelected(pictureBox8))
-                return false;
-
-            return true;
         }
         private enGameStatus _ChekGameStatus()
         {
@@ -530,7 +565,7 @@ namespace tic_tac_toe
             if(_IsSameImageInPictureBoxesDiagonally())
                 return enGameStatus.Win;
 
-            if (!_AreAllCellsSelected())
+            if (!clsCell._AreAllCellsSelected(_GetCells()))
                 return enGameStatus.InProgress;
 
             return enGameStatus.Draw;
