@@ -1,13 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\",
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|c:\\users\\hp\\desktop\\computerscience\\projects\\tic tac toe\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|solutionrelative:home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F538E05A-906D-461A-8777-4CDFC1ECC980}|tic tac toe.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -51,12 +55,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Home.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.Designer.cs",
+              "RelativeDocumentMoniker": "Home.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.Designer.cs",
+              "RelativeToolTip": "Home.Designer.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAASwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:23:08.58Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Home.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\Home.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.cs",
               "RelativeDocumentMoniker": "Home.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\Home.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.cs",
               "RelativeToolTip": "Home.cs",
-              "ViewState": "AgIAAGgBAAAAAAAAAIA3wIABAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAUwAoBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T17:34:19.829Z",
               "EditorCaption": "",
@@ -66,9 +84,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Home.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\Home.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.cs",
               "RelativeDocumentMoniker": "Home.cs",
-              "ToolTip": "C:\\Users\\HP\\Desktop\\ComputerScience\\Courses\\ProgrammingAdvices\\14 - C# - Level 1\\tic tac toe\\Home.cs [Design]",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\ComputerScience\\Projects\\tic tac toe\\Home.cs [Design]",
               "RelativeToolTip": "Home.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T17:31:46.329Z",

@@ -29,199 +29,176 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(clsfrmHome));
-            this.pictureBox8 = new System.Windows.Forms.PictureBox();
-            this.pictureBox7 = new System.Windows.Forms.PictureBox();
-            this.pictureBox6 = new System.Windows.Forms.PictureBox();
-            this.pictureBox5 = new System.Windows.Forms.PictureBox();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pictureBox0 = new System.Windows.Forms.PictureBox();
-            this.lblTurn = new System.Windows.Forms.Label();
-            this.lblPlayerRoundName = new System.Windows.Forms.Label();
-            this.lblWinner = new System.Windows.Forms.Label();
-            this.lblWinnerName = new System.Windows.Forms.Label();
+            this.button1 = new System.Windows.Forms.Button();
+            this.button2 = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.button4 = new System.Windows.Forms.Button();
+            this.button5 = new System.Windows.Forms.Button();
+            this.button6 = new System.Windows.Forms.Button();
+            this.button7 = new System.Windows.Forms.Button();
+            this.button8 = new System.Windows.Forms.Button();
+            this.button9 = new System.Windows.Forms.Button();
             this.btnRestartGame = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox0)).BeginInit();
+            this.label1 = new System.Windows.Forms.Label();
+            this.lblPlayerRoundname = new System.Windows.Forms.Label();
+            this.lblStatusGeme = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
-            // pictureBox8
+            // button1
             // 
-            this.pictureBox8.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox8.Location = new System.Drawing.Point(972, 312);
-            this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(208, 117);
-            this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox8.TabIndex = 8;
-            this.pictureBox8.TabStop = false;
-            this.pictureBox8.Tag = "8";
-            this.pictureBox8.Click += new System.EventHandler(this.pictureBox7_Click);
+            this.button1.Image = ((System.Drawing.Image)(resources.GetObject("button1.Image")));
+            this.button1.Location = new System.Drawing.Point(845, 146);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(203, 102);
+            this.button1.TabIndex = 0;
+            this.button1.Tag = "?";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
-            // pictureBox7
+            // button2
             // 
-            this.pictureBox7.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox7.Location = new System.Drawing.Point(656, 312);
-            this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(292, 117);
-            this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox7.TabIndex = 7;
-            this.pictureBox7.TabStop = false;
-            this.pictureBox7.Tag = "7";
-            this.pictureBox7.Click += new System.EventHandler(this.pictureBox8_Click);
+            this.button2.Image = ((System.Drawing.Image)(resources.GetObject("button2.Image")));
+            this.button2.Location = new System.Drawing.Point(1082, 146);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(203, 102);
+            this.button2.TabIndex = 1;
+            this.button2.Tag = "?";
+            this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
-            // pictureBox6
+            // button3
             // 
-            this.pictureBox6.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox6.Location = new System.Drawing.Point(427, 312);
-            this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(207, 117);
-            this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox6.TabIndex = 6;
-            this.pictureBox6.TabStop = false;
-            this.pictureBox6.Tag = "6";
-            this.pictureBox6.Click += new System.EventHandler(this.pictureBox9_Click);
+            this.button3.Image = ((System.Drawing.Image)(resources.GetObject("button3.Image")));
+            this.button3.Location = new System.Drawing.Point(1323, 146);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(203, 102);
+            this.button3.TabIndex = 2;
+            this.button3.Tag = "?";
+            this.button3.UseVisualStyleBackColor = true;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
-            // pictureBox5
+            // button4
             // 
-            this.pictureBox5.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox5.Location = new System.Drawing.Point(972, 172);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(208, 117);
-            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox5.TabIndex = 5;
-            this.pictureBox5.TabStop = false;
-            this.pictureBox5.Tag = "5";
-            this.pictureBox5.Click += new System.EventHandler(this.pictureBox4_Click);
+            this.button4.Image = ((System.Drawing.Image)(resources.GetObject("button4.Image")));
+            this.button4.Location = new System.Drawing.Point(845, 267);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(203, 102);
+            this.button4.TabIndex = 5;
+            this.button4.Tag = "?";
+            this.button4.UseVisualStyleBackColor = true;
+            this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
-            // pictureBox4
+            // button5
             // 
-            this.pictureBox4.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox4.Location = new System.Drawing.Point(656, 172);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(292, 117);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox4.TabIndex = 4;
-            this.pictureBox4.TabStop = false;
-            this.pictureBox4.Tag = "4";
-            this.pictureBox4.Click += new System.EventHandler(this.pictureBox5_Click);
+            this.button5.Image = ((System.Drawing.Image)(resources.GetObject("button5.Image")));
+            this.button5.Location = new System.Drawing.Point(1082, 267);
+            this.button5.Name = "button5";
+            this.button5.Size = new System.Drawing.Size(203, 102);
+            this.button5.TabIndex = 4;
+            this.button5.Tag = "?";
+            this.button5.UseVisualStyleBackColor = true;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
-            // pictureBox3
+            // button6
             // 
-            this.pictureBox3.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox3.Location = new System.Drawing.Point(427, 172);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(207, 117);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox3.TabIndex = 3;
-            this.pictureBox3.TabStop = false;
-            this.pictureBox3.Tag = "3";
-            this.pictureBox3.Click += new System.EventHandler(this.pictureBox6_Click);
+            this.button6.Image = ((System.Drawing.Image)(resources.GetObject("button6.Image")));
+            this.button6.Location = new System.Drawing.Point(1323, 267);
+            this.button6.Name = "button6";
+            this.button6.Size = new System.Drawing.Size(203, 102);
+            this.button6.TabIndex = 3;
+            this.button6.Tag = "?";
+            this.button6.UseVisualStyleBackColor = true;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
-            // pictureBox2
+            // button7
             // 
-            this.pictureBox2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox2.Location = new System.Drawing.Point(972, 25);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(208, 117);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox2.TabIndex = 2;
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Tag = "2";
-            this.pictureBox2.Click += new System.EventHandler(this.pictureBox3_Click);
+            this.button7.Image = ((System.Drawing.Image)(resources.GetObject("button7.Image")));
+            this.button7.Location = new System.Drawing.Point(845, 388);
+            this.button7.Name = "button7";
+            this.button7.Size = new System.Drawing.Size(203, 102);
+            this.button7.TabIndex = 8;
+            this.button7.Tag = "?";
+            this.button7.UseVisualStyleBackColor = true;
+            this.button7.Click += new System.EventHandler(this.button7_Click);
             // 
-            // pictureBox1
+            // button8
             // 
-            this.pictureBox1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox1.Location = new System.Drawing.Point(656, 25);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(292, 117);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 1;
-            this.pictureBox1.TabStop = false;
-            this.pictureBox1.Tag = "1";
-            this.pictureBox1.Click += new System.EventHandler(this.pictureBox2_Click);
+            this.button8.Image = ((System.Drawing.Image)(resources.GetObject("button8.Image")));
+            this.button8.Location = new System.Drawing.Point(1082, 388);
+            this.button8.Name = "button8";
+            this.button8.Size = new System.Drawing.Size(203, 102);
+            this.button8.TabIndex = 7;
+            this.button8.Tag = "?";
+            this.button8.UseVisualStyleBackColor = true;
+            this.button8.Click += new System.EventHandler(this.button8_Click);
             // 
-            // pictureBox0
+            // button9
             // 
-            this.pictureBox0.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox0.Location = new System.Drawing.Point(427, 25);
-            this.pictureBox0.Name = "pictureBox0";
-            this.pictureBox0.Size = new System.Drawing.Size(207, 117);
-            this.pictureBox0.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox0.TabIndex = 0;
-            this.pictureBox0.TabStop = false;
-            this.pictureBox0.Tag = "0";
-            this.pictureBox0.Click += new System.EventHandler(this.pictureBox1_Click);
-            // 
-            // lblTurn
-            // 
-            this.lblTurn.AutoSize = true;
-            this.lblTurn.Font = new System.Drawing.Font("Modern No. 20", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTurn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
-            this.lblTurn.Location = new System.Drawing.Point(104, 95);
-            this.lblTurn.Name = "lblTurn";
-            this.lblTurn.Size = new System.Drawing.Size(125, 50);
-            this.lblTurn.TabIndex = 9;
-            this.lblTurn.Text = "Turn";
-            // 
-            // lblPlayerRoundName
-            // 
-            this.lblPlayerRoundName.AutoSize = true;
-            this.lblPlayerRoundName.Font = new System.Drawing.Font("Modern No. 20", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPlayerRoundName.ForeColor = System.Drawing.Color.Teal;
-            this.lblPlayerRoundName.Location = new System.Drawing.Point(71, 154);
-            this.lblPlayerRoundName.Name = "lblPlayerRoundName";
-            this.lblPlayerRoundName.Size = new System.Drawing.Size(345, 50);
-            this.lblPlayerRoundName.TabIndex = 10;
-            this.lblPlayerRoundName.Text = "Name Of Player";
-            // 
-            // lblWinner
-            // 
-            this.lblWinner.AutoSize = true;
-            this.lblWinner.Font = new System.Drawing.Font("Modern No. 20", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblWinner.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
-            this.lblWinner.Location = new System.Drawing.Point(104, 239);
-            this.lblWinner.Name = "lblWinner";
-            this.lblWinner.Size = new System.Drawing.Size(179, 50);
-            this.lblWinner.TabIndex = 11;
-            this.lblWinner.Tag = "";
-            this.lblWinner.Text = "Winner";
-            this.lblWinner.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblWinnerName
-            // 
-            this.lblWinnerName.AutoSize = true;
-            this.lblWinnerName.Font = new System.Drawing.Font("Modern No. 20", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblWinnerName.ForeColor = System.Drawing.Color.Teal;
-            this.lblWinnerName.Location = new System.Drawing.Point(71, 298);
-            this.lblWinnerName.Name = "lblWinnerName";
-            this.lblWinnerName.Size = new System.Drawing.Size(306, 50);
-            this.lblWinnerName.TabIndex = 12;
-            this.lblWinnerName.Text = "Winner Name";
+            this.button9.Image = ((System.Drawing.Image)(resources.GetObject("button9.Image")));
+            this.button9.Location = new System.Drawing.Point(1323, 388);
+            this.button9.Name = "button9";
+            this.button9.Size = new System.Drawing.Size(203, 102);
+            this.button9.TabIndex = 6;
+            this.button9.Tag = "?";
+            this.button9.UseVisualStyleBackColor = true;
+            this.button9.Click += new System.EventHandler(this.button9_Click);
             // 
             // btnRestartGame
             // 
-            this.btnRestartGame.BackColor = System.Drawing.Color.Black;
-            this.btnRestartGame.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnRestartGame.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRestartGame.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRestartGame.ForeColor = System.Drawing.Color.White;
-            this.btnRestartGame.Location = new System.Drawing.Point(80, 418);
+            this.btnRestartGame.Location = new System.Drawing.Point(166, 399);
             this.btnRestartGame.Name = "btnRestartGame";
-            this.btnRestartGame.Size = new System.Drawing.Size(318, 70);
-            this.btnRestartGame.TabIndex = 13;
+            this.btnRestartGame.Size = new System.Drawing.Size(203, 102);
+            this.btnRestartGame.TabIndex = 9;
             this.btnRestartGame.Text = "Restart Game";
-            this.btnRestartGame.UseVisualStyleBackColor = false;
-            this.btnRestartGame.Click += new System.EventHandler(this.btnRestartGame_Click);
+            this.btnRestartGame.UseVisualStyleBackColor = true;
+            this.btnRestartGame.Click += new System.EventHandler(this.button10_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Yellow;
+            this.label1.Location = new System.Drawing.Point(199, 95);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(88, 37);
+            this.label1.TabIndex = 10;
+            this.label1.Text = "Turn";
+            // 
+            // lblPlayerRoundname
+            // 
+            this.lblPlayerRoundname.AutoSize = true;
+            this.lblPlayerRoundname.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPlayerRoundname.ForeColor = System.Drawing.Color.Lime;
+            this.lblPlayerRoundname.Location = new System.Drawing.Point(177, 146);
+            this.lblPlayerRoundname.Name = "lblPlayerRoundname";
+            this.lblPlayerRoundname.Size = new System.Drawing.Size(139, 37);
+            this.lblPlayerRoundname.TabIndex = 11;
+            this.lblPlayerRoundname.Text = "Player 1";
+            // 
+            // lblStatusGeme
+            // 
+            this.lblStatusGeme.AutoSize = true;
+            this.lblStatusGeme.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblStatusGeme.ForeColor = System.Drawing.Color.Lime;
+            this.lblStatusGeme.Location = new System.Drawing.Point(177, 286);
+            this.lblStatusGeme.Name = "lblStatusGeme";
+            this.lblStatusGeme.Size = new System.Drawing.Size(192, 37);
+            this.lblStatusGeme.TabIndex = 13;
+            this.lblStatusGeme.Text = "In Progrees";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.Yellow;
+            this.label4.Location = new System.Drawing.Point(199, 235);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(125, 37);
+            this.label4.TabIndex = 12;
+            this.label4.Text = "Winner";
             // 
             // clsfrmHome
             // 
@@ -229,34 +206,23 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
             this.ClientSize = new System.Drawing.Size(1726, 673);
+            this.Controls.Add(this.lblStatusGeme);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.lblPlayerRoundname);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.btnRestartGame);
-            this.Controls.Add(this.lblWinnerName);
-            this.Controls.Add(this.lblWinner);
-            this.Controls.Add(this.lblPlayerRoundName);
-            this.Controls.Add(this.lblTurn);
-            this.Controls.Add(this.pictureBox8);
-            this.Controls.Add(this.pictureBox7);
-            this.Controls.Add(this.pictureBox6);
-            this.Controls.Add(this.pictureBox5);
-            this.Controls.Add(this.pictureBox4);
-            this.Controls.Add(this.pictureBox3);
-            this.Controls.Add(this.pictureBox2);
-            this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.pictureBox0);
+            this.Controls.Add(this.button7);
+            this.Controls.Add(this.button8);
+            this.Controls.Add(this.button9);
+            this.Controls.Add(this.button4);
+            this.Controls.Add(this.button5);
+            this.Controls.Add(this.button6);
+            this.Controls.Add(this.button3);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.button1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "clsfrmHome";
             this.Text = "Tic Tac Toe Game";
-            this.Load += new System.EventHandler(this.clsfrmHome_Load);
-            this.Paint += new System.Windows.Forms.PaintEventHandler(this.clsfrmHome_Paint);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox0)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -264,20 +230,20 @@
 
         #endregion
 
-        private System.Windows.Forms.PictureBox pictureBox8;
-        private System.Windows.Forms.PictureBox pictureBox7;
-        private System.Windows.Forms.PictureBox pictureBox6;
-        private System.Windows.Forms.PictureBox pictureBox5;
-        private System.Windows.Forms.PictureBox pictureBox4;
-        private System.Windows.Forms.PictureBox pictureBox3;
-        private System.Windows.Forms.PictureBox pictureBox2;
-        private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.PictureBox pictureBox0;
-        private System.Windows.Forms.Label lblTurn;
-        private System.Windows.Forms.Label lblPlayerRoundName;
-        private System.Windows.Forms.Label lblWinner;
-        private System.Windows.Forms.Label lblWinnerName;
+        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Button button6;
+        private System.Windows.Forms.Button button7;
+        private System.Windows.Forms.Button button8;
+        private System.Windows.Forms.Button button9;
         private System.Windows.Forms.Button btnRestartGame;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblPlayerRoundname;
+        private System.Windows.Forms.Label lblStatusGeme;
+        private System.Windows.Forms.Label label4;
     }
 }
 
